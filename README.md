@@ -34,7 +34,7 @@ Con [Diff](https://www.diffmdz.com) diseño, desarrollo y alojo tiendas, landing
 
 ### Recorrido
 
-<img alt="2024, tecnicatura en la UTN FRM. 2024 a hoy, Diff. 2026, tesis aprobada, Google Cybersecurity Certificate y TryHackMe en curso." src="./assets/path.svg" width="100%">
+<img alt="2024, tecnicatura en la UTN FRM. 14 de octubre de 2026, creación de Diff. 2026, tesis aprobada, Google Cybersecurity Certificate y TryHackMe en curso." src="./assets/path.svg" width="100%">
 
 ### Estudios
 
