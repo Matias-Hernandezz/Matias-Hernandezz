@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img" aria-label="2024, Tecnicatura en Programación en la UTN FRM. 2024 a hoy, fundador de Diff. 2026, tesis aprobada. Google Cybersecurity Certificate y TryHackMe en curso.">
+  <rect width="880" height="168" rx="18" fill="#141414"/>
+  <rect x=".5" y=".5" width="879" height="167" rx="17.5" fill="none" stroke="#2A2A2A"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="28" y="48" fill="#8A8A8A" font-size="13">2024</text>
+    <text x="108" y="48" fill="#F3F3F3" font-size="15">Tecnicatura en Programación, UTN Facultad Regional Mendoza.</text>
+    <text x="28" y="88" fill="#8A8A8A" font-size="13">2024 — hoy</text>
+    <text x="108" y="88" fill="#F3F3F3" font-size="15">Diff. Desarrollo y alojamiento de soluciones web.</text>
+    <text x="28" y="128" fill="#8A8A8A" font-size="13">2026</text>
+    <text x="108" y="128" fill="#F3F3F3" font-size="15">Tesis aprobada. Google Cybersecurity Certificate y TryHackMe, en curso.</text>
+  </g>
+</svg>

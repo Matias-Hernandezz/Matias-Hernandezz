@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="132" viewBox="0 0 880 132" role="img" aria-label="Técnico Universitario en Programación, UTN FRM, agosto 2024 a noviembre 2026. Secundario en humanidades, I.S.E.P., Godoy Cruz.">
+  <rect width="880" height="132" rx="18" fill="#141414"/>
+  <rect x=".5" y=".5" width="879" height="131" rx="17.5" fill="none" stroke="#2A2A2A"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="28" y="48" fill="#F3F3F3" font-size="15">Técnico Universitario en Programación — UTN FRM · ago 2024 – nov 2026</text>
+    <text x="28" y="74" fill="#8A8A8A" font-size="13">Plan completo y tesis final aprobada.</text>
+    <text x="28" y="104" fill="#F3F3F3" font-size="15">Secundario, orientación en Humanidades — I.S.E.P., Godoy Cruz</text>
+  </g>
+</svg>

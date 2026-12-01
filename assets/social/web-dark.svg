@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" role="img" aria-label="diffmdz.com">
+  <rect width="150" height="44" rx="22" fill="#141414" stroke="#2A2A2A"/>
+  <circle cx="24" cy="22" r="7" fill="none" stroke="#E8E8E8" stroke-width="1.5"/>
+  <path d="M17 22h14M24 15c2.2 2.2 3.2 4.6 3.2 7s-1 4.8-3.2 7c-2.2-2.2-3.2-4.6-3.2-7s1-4.8 3.2-7z" fill="none" stroke="#E8E8E8" stroke-width="1.3"/>
+  <text x="40" y="27" fill="#E8E8E8" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">diffmdz.com</text>
+</svg>
